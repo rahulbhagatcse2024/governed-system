@@ -1,0 +1,12 @@
+# Public snapshot. Review each addition before extending this list.
+*
+!/.gitignore
+!/README.md
+!/package.json
+!/src/
+!/src/model.js
+!/test/
+!/test/model.test.mjs
+!/docs/
+!/docs/architecture.md
+!/docs/overview.png

@@ -1,0 +1,12 @@
+{
+  "name": "governed-system",
+  "private": true,
+  "type": "module",
+  "description": "Public dashboard examples for a governed coding-agent workflow",
+  "scripts": {
+    "test": "node --test test/model.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
